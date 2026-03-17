@@ -4,7 +4,11 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
+<<<<<<< HEAD
   productGUID: 303f7e42717224e79a88bcb907ee997f
+=======
+  productGUID: b6324e1bb109c4f8791df415ebee9716
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +17,11 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
+<<<<<<< HEAD
   productName: DeadWest
+=======
+  productName: TesterDeadWest
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -515,7 +523,11 @@ PlayerSettings:
   ps4GarlicHeapSize: 2048
   ps4ProGarlicHeapSize: 2560
   playerPrefsMaxSize: 32768
+<<<<<<< HEAD
   ps4Passcode: rLspiTffp8wK4aUQ9cdUrvLMAfPKKqQZ
+=======
+  ps4Passcode: 2ta80ObUtHGnjhk8UQDGjndjCeLgtwGu
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   ps4pnSessions: 1
   ps4pnPresence: 1
   ps4pnFriends: 1
@@ -604,14 +616,22 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
+<<<<<<< HEAD
   metroPackageName: DeadWest
+=======
+  metroPackageName: TesterDeadWest
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
+<<<<<<< HEAD
   metroApplicationDescription: DeadWest
+=======
+  metroApplicationDescription: TesterDeadWest
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -680,6 +700,7 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
+<<<<<<< HEAD
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   cloudProjectId: 2bf155e2-75ed-407d-a3c3-2c01e6b9e2d7
@@ -687,6 +708,15 @@ PlayerSettings:
   qualitySettingsNames: []
   projectName: DeadWest
   organizationId: gecko_moh
+=======
+  activeInputHandler: 2
+  windowsGamepadBackendHint: 0
+  cloudProjectId: 5a1f4f65-95eb-429a-bc75-4af78880188f
+  framebufferDepthMemorylessMode: 0
+  qualitySettingsNames: []
+  projectName: TesterDeadWest
+  organizationId: krishchudasama
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

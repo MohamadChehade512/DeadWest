@@ -13,6 +13,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shaderVariantLimit: 128
+<<<<<<< HEAD
+=======
+  overrideShaderVariantLimit: 0
+>>>>>>> ab8611f (Initial movement and cowboy commits)
   customInterpolatorErrorThreshold: 32
   customInterpolatorWarningThreshold: 16
   customHeatmapValues: {fileID: 0}
